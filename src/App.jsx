@@ -12,6 +12,7 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import Quote from './pages/Quote'
 import Credits from './pages/Credits'
+import Policy from './pages/Policy'
 
 export default function App() {
   return (
@@ -29,6 +30,9 @@ export default function App() {
         <Route path="contact" element={<Contact />} />
         <Route path="quote" element={<Quote />} />
         <Route path="credits" element={<Credits />} />
+        <Route path="privacy-policy" element={<Policy slug="privacy-policy" />} />
+        <Route path="terms" element={<Policy slug="terms" />} />
+        <Route path="refund-policy" element={<Policy slug="refund-policy" />} />
         <Route path="*" element={
           <section className="section container center" style={{ paddingTop: 180 }}>
             <h1>Page not found</h1><p className="muted" style={{ margin: '12px 0 24px' }}>That trail doesn't lead anywhere.</p>

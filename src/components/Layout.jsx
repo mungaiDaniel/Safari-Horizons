@@ -70,6 +70,8 @@ export default function Layout() {
             <h4>Company</h4>
             <Link to="/about">About us</Link><Link to="/services">Services</Link>
             <Link to="/contact">Contact</Link><Link to="/quote">Request a quote</Link>
+            <Link to="/terms">Terms &amp; Conditions</Link><Link to="/refund-policy">Cancellation &amp; Refunds</Link>
+            <Link to="/privacy-policy">Privacy Policy</Link>
           </div>
           <div>
             <h4>Contact</h4>
