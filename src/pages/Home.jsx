@@ -6,7 +6,7 @@ import Reveal from '../components/Reveal'
 import { SectionHead, TourCard, DealCard } from '../components/Bits'
 import { media, videos } from '../data/media'
 import { tours } from '../data/tours'
-import { destinations, beachDeals, residentDeals, visitorDeals, team, posts } from '../data/content'
+import { destinations, beachDeals, residentDeals, visitorDeals, posts } from '../data/content'
 import { brand } from '../data/brand'
 
 const dealTabs = { 'Beach Resorts': beachDeals, 'Resident Safaris': residentDeals, 'Visitor Safaris': visitorDeals }
@@ -114,20 +114,6 @@ export default function Home() {
               [Headset, '24/7 support', 'A real person on the line, any hour.'],
               [ShieldCheck, 'Travel protection', 'Insurance options to keep you covered.']].map(([I, t, p], i) => (
               <Reveal key={t} delay={i * 0.1}><div className="feature"><div className="feature__icon"><I /></div><h3>{t}</h3><p>{p}</p></div></Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* TEAM */}
-      <section className="section">
-        <div className="container">
-          <SectionHead eyebrow="Meet the experts" title="Speak to a specialist" text="Call us or book a video chat to start planning your tailor-made trip." />
-          <div className="grid grid--3">
-            {team.map((p, i) => (
-              <Reveal key={p.name} delay={i * 0.1}>
-                <div className="person"><div className="img-wrap"><Img src={p.img} alt={p.name} /></div><h3>{p.name}</h3><p className="muted">{p.role}</p></div>
-              </Reveal>
             ))}
           </div>
         </div>
