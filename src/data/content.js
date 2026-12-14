@@ -58,13 +58,6 @@ export const team = [
   { name: 'Cathy', role: 'Gorilla Trekking Specialist', img: media.team3 },
 ]
 
-export const testimonials = [
-  { name: 'Sarah J.', role: 'Honeymooner', text: 'Every detail was thought through. The balloon ride at sunrise is something we will never forget.' },
-  { name: 'David W.', role: 'Safari enthusiast', text: 'Our guide spotted a leopard before anyone else. Brilliant planning from start to finish.' },
-  { name: 'Amber B.', role: 'Family traveller', text: 'They dropped our fare when the price fell, after we had already paid. Honest people.' },
-  { name: 'Michael B.', role: 'Business traveller', text: 'Fast replies, clear quotes and zero stress booking a family holiday.' },
-]
-
 export const fleet = [
   { name: 'Executive Saloon', seats: '1–3 guests', text: 'Comfortable, discreet airport and city transfers.', img: '/media/photos/fleet-1.jpg' },
   { name: 'Safari Vehicle', seats: '4–7 guests', text: 'Open-sided 4x4 with plenty of room for game viewing.', img: '/media/photos/fleet-3.jpg' },

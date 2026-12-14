@@ -136,13 +136,6 @@ section { position: relative; }
 .person .img-wrap { width: 180px; height: 180px; margin: 0 auto 16px; border-radius: 50%; overflow: hidden; border: 4px solid var(--amber); }
 .person img, .person .img-fallback { width: 100%; height: 100%; object-fit: cover; }
 
-/* testimonials */
-.quote { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); padding: 30px; border-radius: var(--radius); height: 100%; }
-.quote p { font-family: var(--font-display); font-size: 1.15rem; font-style: italic; margin-bottom: 20px; }
-.quote strong { display: block; color: var(--amber-2); }
-.quote span { font-size: .85rem; opacity: .7; }
-.stars { color: var(--amber-2); letter-spacing: 3px; margin-bottom: 12px; }
-
 /* CTA band */
 .cta { color: #fff; text-align: center; padding: 120px 0; overflow: hidden; }
 .cta__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

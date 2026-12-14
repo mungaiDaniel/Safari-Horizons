@@ -6,7 +6,7 @@ import Reveal from '../components/Reveal'
 import { SectionHead, TourCard, DealCard } from '../components/Bits'
 import { media, videos } from '../data/media'
 import { tours } from '../data/tours'
-import { destinations, beachDeals, residentDeals, visitorDeals, team, testimonials, posts } from '../data/content'
+import { destinations, beachDeals, residentDeals, visitorDeals, team, posts } from '../data/content'
 import { brand } from '../data/brand'
 
 const dealTabs = { 'Beach Resorts': beachDeals, 'Resident Safaris': residentDeals, 'Visitor Safaris': visitorDeals }
@@ -127,20 +127,6 @@ export default function Home() {
             {team.map((p, i) => (
               <Reveal key={p.name} delay={i * 0.1}>
                 <div className="person"><div className="img-wrap"><Img src={p.img} alt={p.name} /></div><h3>{p.name}</h3><p className="muted">{p.role}</p></div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS */}
-      <section className="section section--forest">
-        <div className="container">
-          <SectionHead eyebrow="Kind words" title="What our travellers say" />
-          <div className="grid grid--4">
-            {testimonials.map((t, i) => (
-              <Reveal key={t.name} delay={i * 0.08}>
-                <div className="quote"><div className="stars">★★★★★</div><p>“{t.text}”</p><strong>{t.name}</strong><span>{t.role}</span></div>
               </Reveal>
             ))}
           </div>
