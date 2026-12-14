@@ -4,7 +4,7 @@ import { PageHero, TourCard } from '../components/Bits'
 import { tours } from '../data/tours'
 import { media, videos } from '../data/media'
 
-const cats = ['All', 'Safari', 'Beach', 'Honeymoon', 'Adventure', 'Luxury']
+const cats = ['All', 'Safari', 'Beach', 'Airbnb', 'Honeymoon', 'Adventure', 'Luxury']
 
 export default function Tours() {
   const [params] = useSearchParams()
@@ -13,7 +13,7 @@ export default function Tours() {
 
   return (
     <>
-      <PageHero eyebrow="Tours" title="Journeys worth taking" text="Hand-built itineraries across East Africa and beyond." img={media.heroWildlife} video={videos.wildlife} />
+      <PageHero eyebrow="Tours" title="Journeys worth taking" text="Safaris, beach holidays and Airbnb stays across East Africa and beyond." img={media.heroWildlife} video={videos.wildlife} />
       <section className="section">
         <div className="container">
           <div className="tabs">
